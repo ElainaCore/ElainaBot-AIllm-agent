@@ -1,4 +1,4 @@
-AGENT = {
+TOOL = {
     'id': 'web_search',
     'name': '互联网搜索',
     'description': '需要查询公开互联网中的即时信息时搜索网页摘要。',

@@ -1,4 +1,4 @@
-AGENT = {
+TOOL = {
     'id': 'music',
     'name': '点歌',
     'description': '用户想听歌或点歌时搜索并直接发送歌曲语音。',
