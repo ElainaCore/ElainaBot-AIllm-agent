@@ -40,3 +40,4 @@ async def run(arguments, context):
 - `encoder.py`：Base64、URL 和 HTML 实体编解码。
 - `hash_tool.py`：计算文本哈希或 HMAC 摘要。
 - `number_converter.py`：在 2 到 36 进制之间转换整数。
+- `schedule_reminder.py`：根据当前消息触发者创建、查看或取消一次性定时提醒；任务目标由程序固定在当前会话。
